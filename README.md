@@ -125,14 +125,14 @@ mcpx add github --dry-run
 | `notion` | Read and write Notion pages | notes |
 | `figma` | Access Figma designs | design |
 
-**Want to add a server?** [Open a PR](https://github.com/yourusername/mcpx/pulls) to update `src/registry.js`.
+**Want to add a server?** [Open a PR](https://github.com/LOVERSO/mcpx/pulls) to update `src/registry.js`.
 
 ---
 
 ## Contributing
 
 ```bash
-git clone https://github.com/yourusername/mcpx
+git clone https://github.com/LOVERSO/mcpx
 cd mcpx
 npm install
 node bin/mcpx.js list
@@ -169,4 +169,4 @@ MIT
 
 ---
 
-*Built because configuring MCP servers by hand is tedious. If this saves you time, consider [sponsoring](https://github.com/sponsors/yourusername) ❤️*
+*Built because configuring MCP servers by hand is tedious. If this saves you time, consider [sponsoring](https://github.com/sponsors/LOVERSO) ❤️*
